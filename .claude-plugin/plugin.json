@@ -1,0 +1,10 @@
+{
+  "name": "short-video",
+  "version": "1.0.0",
+  "description": "Generate vertical short videos (TikTok, Reels, Shorts) with a 2-second hook, natural TTS voice-over in 25+ languages, animated cartoon characters or AI visuals and big karaoke subtitles. Delivers MP4 + script + caption + hashtags. Never uploads.",
+  "author": {"name": "AstroSoftwareMoon", "url": "https://github.com/AstroSoftwareMoon"},
+  "homepage": "https://github.com/AstroSoftwareMoon/short-video-skill",
+  "repository": "https://github.com/AstroSoftwareMoon/short-video-skill",
+  "license": "MIT",
+  "keywords": ["tiktok", "reels", "youtube-shorts", "short-video", "video-generator", "tts", "subtitles", "captions", "faceless-video", "explainer", "animation", "ffmpeg"]
+}

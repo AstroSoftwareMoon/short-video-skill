@@ -1,0 +1,502 @@
+{
+  "title": "Why does it rain?",
+  "language": "en-US",
+  "platform": "universal",
+  "style": "boxed",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+4%"
+  },
+  "pacing": {
+    "wpm": 145
+  },
+  "subtitles": {
+    "position_y": 1000
+  },
+  "cartoon": {
+    "set": {
+      "sky": [
+        "#38BDF8",
+        "#BAE6FD"
+      ],
+      "light": [
+        780,
+        560
+      ],
+      "far_clouds": 3,
+      "mountains": [
+        {
+          "x": 300,
+          "y": 1460,
+          "w": 660,
+          "h": 460,
+          "color": "#64748B"
+        },
+        {
+          "x": 830,
+          "y": 1460,
+          "w": 800,
+          "h": 580,
+          "color": "#475569"
+        }
+      ]
+    },
+    "buddy": {
+      "x": 270,
+      "y": 1720,
+      "scale": 0.95,
+      "talk": true,
+      "hair_style": "bun",
+      "hair": "#7C2D12",
+      "skin": "#C68B59",
+      "shirt": "#FACC15",
+      "pants": "#334155"
+    },
+    "camera": "zoom-in",
+    "zoom": 1.05
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "Ever wondered why it rains? Here's the 30-second version.",
+      "background": {
+        "type": "cartoon",
+        "set": {
+          "sky": [
+            "#334155",
+            "#94A3B8"
+          ],
+          "haze": false,
+          "far_clouds": 2
+        },
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "cloud",
+            "variant": "storm",
+            "face": true,
+            "x": 580,
+            "y": 660,
+            "bob": 8
+          },
+          {
+            "kind": "rain",
+            "area": [
+              340,
+              880
+            ],
+            "y0": 740,
+            "y1": 1560,
+            "start": 0.2
+          },
+          {
+            "kind": "buddy",
+            "pose": "explain"
+          }
+        ]
+      },
+      "title": "Why does it rain?"
+    },
+    {
+      "role": "body",
+      "text": "It all starts with the sun. It heats up oceans, rivers, even puddles.",
+      "background": {
+        "type": "cartoon",
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "sun",
+            "x": 760,
+            "y": 580,
+            "r": 125
+          },
+          {
+            "kind": "label",
+            "text": "HEAT",
+            "x": 760,
+            "y": 760,
+            "bg": "#FDE68A",
+            "start": 1.2
+          },
+          {
+            "kind": "buddy",
+            "pose": "point"
+          }
+        ]
+      }
+    },
+    {
+      "role": "body",
+      "text": "That water turns into invisible vapor and floats up into the sky. That's evaporation.",
+      "background": {
+        "type": "cartoon",
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "sun",
+            "x": 760,
+            "y": 560,
+            "r": 110,
+            "enter": "none"
+          },
+          {
+            "kind": "vapor",
+            "area": [
+              560,
+              960
+            ],
+            "y0": 1590,
+            "y1": 680
+          },
+          {
+            "kind": "arrow",
+            "from": [
+              990,
+              1470
+            ],
+            "to": [
+              930,
+              760
+            ],
+            "bend": -0.12,
+            "start": 0.6
+          },
+          {
+            "kind": "label",
+            "text": "EVAPORATION",
+            "x": 610,
+            "y": 760,
+            "bg": "#FFFFFF",
+            "start": 1.1
+          },
+          {
+            "kind": "buddy",
+            "pose": "explain"
+          }
+        ]
+      }
+    },
+    {
+      "role": "body",
+      "text": "Up there it's cold. The vapor cools into tiny droplets, and billions of them make a cloud.",
+      "background": {
+        "type": "cartoon",
+        "set": {
+          "sky": [
+            "#0284C7",
+            "#BAE6FD"
+          ]
+        },
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "vapor",
+            "area": [
+              470,
+              760
+            ],
+            "y0": 1520,
+            "y1": 640
+          },
+          {
+            "kind": "cloud",
+            "face": true,
+            "x": 600,
+            "y": 560,
+            "grow": [
+              0.35,
+              1.0
+            ],
+            "enter": "fade"
+          },
+          {
+            "kind": "emoji",
+            "char": "🥶",
+            "x": 900,
+            "y": 560,
+            "size": 130,
+            "start": 0.4,
+            "bob": 6
+          },
+          {
+            "kind": "label",
+            "text": "CONDENSATION",
+            "x": 600,
+            "y": 760,
+            "bg": "#E0F2FE",
+            "start": 1.6
+          },
+          {
+            "kind": "buddy",
+            "pose": "point"
+          }
+        ]
+      }
+    },
+    {
+      "role": "payoff",
+      "text": "Those droplets bump into each other, merge, and get heavier. When the cloud can't hold them anymore… rain!",
+      "background": {
+        "type": "cartoon",
+        "set": {
+          "sky": [
+            "#475569",
+            "#CBD5E1"
+          ],
+          "haze": false
+        },
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "cloud",
+            "variant": "storm",
+            "face": true,
+            "x": 600,
+            "y": 560,
+            "enter": "none",
+            "bob": 6
+          },
+          {
+            "kind": "rain",
+            "area": [
+              380,
+              860
+            ],
+            "y0": 660,
+            "y1": 1560,
+            "start": 1.6,
+            "count": 34,
+            "speed": 1.1
+          },
+          {
+            "kind": "label",
+            "text": "PRECIPITATION",
+            "x": 600,
+            "y": 760,
+            "bg": "#BFDBFE",
+            "start": 2.4
+          },
+          {
+            "kind": "drop",
+            "x": 560,
+            "y": 1700,
+            "scale": 0.45,
+            "enter": "fall",
+            "start": 2.2,
+            "bob": 5
+          },
+          {
+            "kind": "buddy",
+            "pose": "cheer"
+          }
+        ]
+      }
+    },
+    {
+      "role": "loop",
+      "text": "Then the water flows back to the sea and the whole thing starts over. Follow for more science in 30 seconds.",
+      "background": {
+        "type": "cartoon",
+        "actors": [
+          {
+            "kind": "sea",
+            "y": 1540
+          },
+          {
+            "kind": "hill",
+            "x": 230,
+            "y": 1830,
+            "w": 780,
+            "h": 420,
+            "color": "#4ADE80",
+            "enter": "none"
+          },
+          {
+            "kind": "tree",
+            "x": 95,
+            "y": 1690,
+            "scale": 0.75,
+            "enter": "none"
+          },
+          {
+            "kind": "sun",
+            "x": 870,
+            "y": 560,
+            "r": 85
+          },
+          {
+            "kind": "cloud",
+            "variant": "storm",
+            "face": true,
+            "x": 420,
+            "y": 600,
+            "scale": 0.8,
+            "bob": 6
+          },
+          {
+            "kind": "rain",
+            "area": [
+              260,
+              560
+            ],
+            "y0": 680,
+            "y1": 1520
+          },
+          {
+            "kind": "vapor",
+            "area": [
+              720,
+              990
+            ],
+            "y0": 1580,
+            "y1": 780
+          },
+          {
+            "kind": "arrow",
+            "from": [
+              1000,
+              1460
+            ],
+            "to": [
+              960,
+              820
+            ],
+            "bend": -0.1,
+            "start": 0.3
+          },
+          {
+            "kind": "arrow",
+            "from": [
+              800,
+              700
+            ],
+            "to": [
+              640,
+              640
+            ],
+            "bend": 0.35,
+            "start": 0.6
+          },
+          {
+            "kind": "drop",
+            "x": 560,
+            "y": 1700,
+            "scale": 0.45,
+            "bob": 5,
+            "enter": "none"
+          },
+          {
+            "kind": "buddy",
+            "pose": "wave"
+          }
+        ]
+      },
+      "title": "The water cycle"
+    }
+  ],
+  "caption": "Today's rain might have been a puddle last week 🌧️ The water cycle, explained in 30 seconds. What should I explain next?",
+  "hashtags": [
+    "#science",
+    "#watercycle",
+    "#rain",
+    "#learnontiktok"
+  ],
+  "notes": "Transcreated, not translated: 'Ever wondered…' is the natural US hook; 'puddles' keeps the everyday image; CTA uses 'Follow for more'.",
+  "youtube_title": "Why does it rain? The water cycle in 30 seconds"
+}

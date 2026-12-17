@@ -1,0 +1,39 @@
+{
+  "_note": "Recommended voices per locale. edge = Microsoft Edge neural voices via the free edge-tts package (list all with: edge-tts --list-voices). espeak = offline fallback (robotic, for drafts/CI only). openai voices are multilingual: the language comes from the text. elevenlabs needs a voice_id from your account (eleven_multilingual_v2 speaks 29 languages).",
+  "edge": {
+    "es-ES": ["es-ES-AlvaroNeural", "es-ES-ElviraNeural", "es-ES-XimenaNeural"],
+    "es-MX": ["es-MX-JorgeNeural", "es-MX-DaliaNeural"],
+    "es-US": ["es-US-AlonsoNeural", "es-US-PalomaNeural"],
+    "es-AR": ["es-AR-TomasNeural", "es-AR-ElenaNeural"],
+    "es-CO": ["es-CO-GonzaloNeural", "es-CO-SalomeNeural"],
+    "en-US": ["en-US-AndrewNeural", "en-US-AvaNeural", "en-US-BrianNeural", "en-US-EmmaNeural", "en-US-GuyNeural", "en-US-JennyNeural"],
+    "en-GB": ["en-GB-RyanNeural", "en-GB-SoniaNeural"],
+    "en-AU": ["en-AU-WilliamNeural", "en-AU-NatashaNeural"],
+    "en-IN": ["en-IN-PrabhatNeural", "en-IN-NeerjaNeural"],
+    "pt-BR": ["pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", "pt-BR-ThalitaNeural"],
+    "pt-PT": ["pt-PT-DuarteNeural", "pt-PT-RaquelNeural"],
+    "fr-FR": ["fr-FR-HenriNeural", "fr-FR-DeniseNeural", "fr-FR-RemyMultilingualNeural"],
+    "fr-CA": ["fr-CA-JeanNeural", "fr-CA-SylvieNeural"],
+    "de-DE": ["de-DE-ConradNeural", "de-DE-KatjaNeural", "de-DE-FlorianMultilingualNeural"],
+    "it-IT": ["it-IT-DiegoNeural", "it-IT-ElsaNeural", "it-IT-GiuseppeMultilingualNeural"],
+    "ca-ES": ["ca-ES-EnricNeural", "ca-ES-JoanaNeural"],
+    "nl-NL": ["nl-NL-MaartenNeural", "nl-NL-ColetteNeural"],
+    "pl-PL": ["pl-PL-MarekNeural", "pl-PL-ZofiaNeural"],
+    "tr-TR": ["tr-TR-AhmetNeural", "tr-TR-EmelNeural"],
+    "ru-RU": ["ru-RU-DmitryNeural", "ru-RU-SvetlanaNeural"],
+    "uk-UA": ["uk-UA-OstapNeural", "uk-UA-PolinaNeural"],
+    "ar-SA": ["ar-SA-HamedNeural", "ar-SA-ZariyahNeural"],
+    "hi-IN": ["hi-IN-MadhurNeural", "hi-IN-SwaraNeural"],
+    "id-ID": ["id-ID-ArdiNeural", "id-ID-GadisNeural"],
+    "ja-JP": ["ja-JP-KeitaNeural", "ja-JP-NanamiNeural"],
+    "ko-KR": ["ko-KR-InJoonNeural", "ko-KR-SunHiNeural"],
+    "zh-CN": ["zh-CN-YunxiNeural", "zh-CN-XiaoxiaoNeural"]
+  },
+  "espeak": {
+    "es": "es", "es-MX": "es-419", "es-AR": "es-419", "es-CO": "es-419", "es-US": "es-419",
+    "en": "en-us", "en-GB": "en-gb", "pt": "pt-br", "pt-PT": "pt", "fr": "fr", "de": "de", "it": "it",
+    "ca": "ca", "nl": "nl", "pl": "pl", "tr": "tr", "ru": "ru", "uk": "uk", "ar": "ar", "hi": "hi",
+    "id": "id", "ja": "ja", "ko": "ko", "zh": "cmn"
+  },
+  "openai": ["coral", "ash", "ballad", "sage", "verse", "alloy", "echo", "nova", "onyx", "shimmer"]
+}

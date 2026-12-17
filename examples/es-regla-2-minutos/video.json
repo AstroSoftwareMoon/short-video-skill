@@ -1,0 +1,18 @@
+{
+  "title": "La regla de los 2 minutos",
+  "language": "es-MX",
+  "platform": "tiktok",
+  "style": "neon",
+  "voice": {"engine": "edge", "voice": "es-MX-JorgeNeural", "rate": "+6%"},
+  "pacing": {"wpm": 145},
+  "scenes": [
+    {"role": "hook", "text": "Deja de procrastinar en dos minutos.", "title": "Regla de 2 minutos", "sticker": "⏱️"},
+    {"role": "body", "text": "Si una tarea te toma menos de dos minutos, hazla ya. Sin anotarla. Sin pensarla.", "sticker": "✅"},
+    {"role": "proof", "text": "¿Por qué funciona? Lo difícil no es la tarea, es empezar. Y empezar algo pequeño te prende.", "title": "El truco: empezar", "sticker": "🧠"},
+    {"role": "payoff", "text": "Lavar un vaso. Contestar ese mensaje. Abrir el documento. Tu cerebro ya arrancó.", "sticker": "🚀"},
+    {"role": "cta", "text": "Pruébalo hoy y guarda este video para no olvidarlo.", "title": "Guárdalo", "sticker": "📌"}
+  ],
+  "caption": "La regla de los 2 minutos: si te toma menos de dos minutos, hazlo ya. ¿Qué tarea vas a sacar hoy? 👇",
+  "hashtags": ["#productividad", "#procrastinacion", "#habitos", "#tips"],
+  "notes": "Español de México: 'te toma', 'video' sin tilde, 'te prende' en lugar de 'genera impulso'."
+}

@@ -1,0 +1,39 @@
+{
+  "_note": "Limits as published by each platform in 2025. Safe zones are measured on a 1080x1920 canvas and cover the platform UI (top tabs, right action rail, bottom caption/music bar). Re-check official docs if a platform changes its layout.",
+  "universal": {
+    "label": "Universal (TikTok + Reels + Shorts)",
+    "max_seconds": 180,
+    "recommended_seconds": [20, 45],
+    "safe": {"top": 220, "bottom": 480, "left": 60, "right": 160},
+    "caption_max_chars": 2200,
+    "title_max_chars": 100,
+    "hashtags": [3, 5]
+  },
+  "tiktok": {
+    "label": "TikTok",
+    "max_seconds": 600,
+    "recommended_seconds": [15, 45],
+    "safe": {"top": 160, "bottom": 480, "left": 60, "right": 160},
+    "caption_max_chars": 4000,
+    "title_max_chars": 100,
+    "hashtags": [3, 5]
+  },
+  "reels": {
+    "label": "Instagram Reels",
+    "max_seconds": 180,
+    "recommended_seconds": [15, 45],
+    "safe": {"top": 220, "bottom": 440, "left": 60, "right": 150},
+    "caption_max_chars": 2200,
+    "title_max_chars": 100,
+    "hashtags": [3, 5]
+  },
+  "shorts": {
+    "label": "YouTube Shorts",
+    "max_seconds": 180,
+    "recommended_seconds": [20, 50],
+    "safe": {"top": 160, "bottom": 420, "left": 60, "right": 160},
+    "caption_max_chars": 5000,
+    "title_max_chars": 100,
+    "hashtags": [3, 5]
+  }
+}

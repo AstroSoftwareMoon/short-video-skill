@@ -1,0 +1,175 @@
+{
+  "bold-pop": {
+    "description": "Viral karaoke look: huge uppercase white words, active word pops in yellow.",
+    "font_file": "Poppins-ExtraBold.ttf",
+    "font": "Poppins ExtraBold",
+    "font_size": 100,
+    "uppercase": true,
+    "max_words": 4,
+    "primary": "#FFFFFF",
+    "highlight": "#FFE14D",
+    "outline_color": "#000000",
+    "outline": 7,
+    "shadow": 4,
+    "shadow_color": "#00000099",
+    "highlight_mode": "color",
+    "highlight_scale": 112,
+    "title_font_file": "Anton-Regular.ttf",
+    "title_font": "Anton",
+    "title_size": 96,
+    "title_color": "#111111",
+    "title_box": "#FFE14D",
+    "accent": "#FFE14D",
+    "progress_bar": true,
+    "sfx": true,
+    "palette": [
+      [
+        "#1E1B4B",
+        "#7C3AED"
+      ],
+      [
+        "#0F172A",
+        "#0EA5E9"
+      ],
+      [
+        "#3B0764",
+        "#DB2777"
+      ],
+      [
+        "#052E16",
+        "#16A34A"
+      ],
+      [
+        "#431407",
+        "#EA580C"
+      ]
+    ]
+  },
+  "boxed": {
+    "description": "Creator-style: active word sits on a bright green box, the rest stays white.",
+    "font_file": "Poppins-Black.ttf",
+    "font": "Poppins Black",
+    "font_size": 92,
+    "uppercase": true,
+    "max_words": 4,
+    "primary": "#FFFFFF",
+    "highlight": "#22C55E",
+    "highlight_text": "#0B0B0B",
+    "outline_color": "#000000",
+    "outline": 6,
+    "shadow": 0,
+    "shadow_color": "#00000000",
+    "highlight_mode": "box",
+    "highlight_scale": 100,
+    "title_font_file": "Poppins-Black.ttf",
+    "title_font": "Poppins Black",
+    "title_size": 70,
+    "title_color": "#0B0B0B",
+    "title_box": "#FFFFFF",
+    "accent": "#22C55E",
+    "progress_bar": true,
+    "sfx": true,
+    "palette": [
+      [
+        "#0B0B0B",
+        "#1F2937"
+      ],
+      [
+        "#111827",
+        "#065F46"
+      ],
+      [
+        "#18181B",
+        "#3F3F46"
+      ],
+      [
+        "#0C0A09",
+        "#14532D"
+      ]
+    ]
+  },
+  "neon": {
+    "description": "Night/tech look: condensed uppercase type with a cyan glow on the active word.",
+    "font_file": "Anton-Regular.ttf",
+    "font": "Anton",
+    "font_size": 112,
+    "uppercase": true,
+    "max_words": 4,
+    "primary": "#F0F9FF",
+    "highlight": "#22D3EE",
+    "outline_color": "#020617",
+    "outline": 5,
+    "shadow": 0,
+    "shadow_color": "#00000000",
+    "highlight_mode": "glow",
+    "highlight_scale": 108,
+    "title_font_file": "Anton-Regular.ttf",
+    "title_font": "Anton",
+    "title_size": 100,
+    "title_color": "#020617",
+    "title_box": "#22D3EE",
+    "accent": "#22D3EE",
+    "progress_bar": true,
+    "sfx": true,
+    "palette": [
+      [
+        "#020617",
+        "#1E3A8A"
+      ],
+      [
+        "#0F0A1F",
+        "#6D28D9"
+      ],
+      [
+        "#020617",
+        "#0E7490"
+      ],
+      [
+        "#1A0B2E",
+        "#BE185D"
+      ]
+    ]
+  },
+  "clean": {
+    "description": "Calm, editorial: sentence case, soft shadow, sky-blue active word. Good for education.",
+    "font_file": "Poppins-ExtraBold.ttf",
+    "font": "Poppins ExtraBold",
+    "font_size": 82,
+    "uppercase": false,
+    "max_words": 5,
+    "primary": "#FFFFFF",
+    "highlight": "#7DD3FC",
+    "outline_color": "#0F172ACC",
+    "outline": 3,
+    "shadow": 5,
+    "shadow_color": "#00000080",
+    "highlight_mode": "color",
+    "highlight_scale": 104,
+    "title_font_file": "Poppins-ExtraBold.ttf",
+    "title_font": "Poppins ExtraBold",
+    "title_size": 64,
+    "title_color": "#0F172A",
+    "title_box": "#F8FAFC",
+    "accent": "#7DD3FC",
+    "progress_bar": false,
+    "sfx": false,
+    "palette": [
+      [
+        "#0F172A",
+        "#334155"
+      ],
+      [
+        "#1E293B",
+        "#0369A1"
+      ],
+      [
+        "#172554",
+        "#475569"
+      ],
+      [
+        "#1C1917",
+        "#57534E"
+      ]
+    ]
+  }
+}

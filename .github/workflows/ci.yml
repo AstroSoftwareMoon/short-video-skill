@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-noto-color-emoji
+      - name: Python packages
+        run: pip install pillow pytest
+      - name: Environment check
+        run: python3 skills/short-video/scripts/check_env.py
+      - name: Unit tests
+        run: python3 -m pytest -q tests
+      - name: Validate example specs
+        run: for f in examples/*/video.json; do python3 skills/short-video/scripts/validate_script.py "$f"; done
+      - name: Render a preview (offline voice)
+        run: python3 skills/short-video/scripts/make_video.py examples/es-regla-2-minutos/video.json --engine espeak --preview --out /tmp/out
+      - name: QA
+        run: python3 -c "import json,glob; r=json.load(open(glob.glob('/tmp/out/*/report.json')[0])); print(json.dumps(r['qa'], indent=1)); assert r['qa']['passed']"

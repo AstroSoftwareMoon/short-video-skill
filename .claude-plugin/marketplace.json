@@ -1,0 +1,18 @@
+{
+  "name": "short-video-skill",
+  "owner": {"name": "AstroSoftwareMoon", "url": "https://github.com/AstroSoftwareMoon"},
+  "metadata": {
+    "description": "Claude skill that turns a topic into a finished vertical short video (TikTok, Reels, Shorts).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "short-video",
+      "source": "./",
+      "description": "Vertical short videos with hook-first scripts, multilingual TTS voice-over, animated characters and karaoke subtitles. Never uploads.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["tiktok", "reels", "shorts", "video", "tts", "subtitles"]
+    }
+  ]
+}

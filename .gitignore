@@ -1,0 +1,10 @@
+out/
+renders/
+**/generated/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.mp4
+!docs/*.mp4
+.DS_Store
+.env

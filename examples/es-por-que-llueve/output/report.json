@@ -1,0 +1,106 @@
+{
+  "file": "renders/por-que-llueve/por-que-llueve.mp4",
+  "slug": "por-que-llueve",
+  "language": "es-ES",
+  "platform": "universal",
+  "style": "bold-pop",
+  "duration_s": 40.05,
+  "spoken_words": 95.0,
+  "wpm": 146.2,
+  "voice": {
+    "engine": "espeak",
+    "raw_wpm": 146.2,
+    "tempo": 1.0
+  },
+  "font": "Poppins ExtraBold",
+  "font_fallback": false,
+  "subtitle_lines": 34,
+  "max_words_per_line": 4,
+  "hook_ends_at_s": 1.33,
+  "validation": {
+    "ok": true,
+    "stats": {
+      "language": "es-ES",
+      "platform": "universal",
+      "scenes": 6,
+      "spoken_words": 95.0,
+      "target_wpm": 145,
+      "estimated_seconds": 39.3
+    },
+    "issues": [
+      {
+        "level": "info",
+        "code": "espeak",
+        "msg": "espeak-ng is robotic: fine for drafts/CI, use edge/elevenlabs/openai for delivery."
+      }
+    ]
+  },
+  "qa": {
+    "passed": true,
+    "lufs": -14.2,
+    "checks": [
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920 (want 1080x1920)"
+      },
+      {
+        "name": "frame rate",
+        "ok": true,
+        "detail": "30.00 fps"
+      },
+      {
+        "name": "video codec",
+        "ok": true,
+        "detail": "h264 yuv420p"
+      },
+      {
+        "name": "audio",
+        "ok": true,
+        "detail": "aac 48000 Hz"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "40.1s (max 180s for Universal (TikTok + Reels + Shorts))"
+      },
+      {
+        "name": "loudness",
+        "ok": true,
+        "detail": "-14.2 LUFS integrated (target -14)"
+      },
+      {
+        "name": "voice starts immediately",
+        "ok": true,
+        "detail": "first word at 0.00s"
+      },
+      {
+        "name": "hook within 2 s",
+        "ok": true,
+        "detail": "hook sentence ends at 1.33s"
+      },
+      {
+        "name": "words per subtitle line",
+        "ok": true,
+        "detail": "max 4 (limit 6)"
+      },
+      {
+        "name": "subtitle on first frame",
+        "ok": true,
+        "detail": "first line at 0.00s"
+      },
+      {
+        "name": "readable line durations",
+        "ok": true,
+        "detail": "0 lines shorter than 0.35s"
+      },
+      {
+        "name": "file size",
+        "ok": true,
+        "detail": "10.0 MB"
+      }
+    ]
+  },
+  "render_seconds": 239.9,
+  "uploaded": false
+}
